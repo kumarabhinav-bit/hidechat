@@ -1,0 +1,27 @@
+﻿Analyzing 3 items...                                            
+
+warning - Dead code - lib\main.dart:162:39 - dead_code
+warning - The left operand can't be null, so the right operand is never executed - lib\main.dart:162:42 - dead_null_aware_expression
+   info - Don't use 'BuildContext's across async gaps - lib\main.dart:169:21 - use_build_context_synchronously
+
+flutter : 3 issues 
+found. (ran in 3.3s)
+At line:1 char:1
++ flutter analyze 
+lib/main.dart lib/scree
+ns/settings_screen.dart
+ lib/sc ...
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (3 issues foun   
+ d. (ran in 3.3s):S    
+tring) [], RemoteE    
+xception
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 

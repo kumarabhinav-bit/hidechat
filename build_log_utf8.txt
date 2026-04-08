@@ -1,0 +1,196 @@
+﻿Running Gradle task 'assembleRelease'...                        
+flutter : Invalid 
+depfile: C:\DevOps\hide
+_chat\hide_chat\.dart_t
+ool\flutter_build\ea9ae
+e80dc35726db9379373ab1d
+1f21\kernel_snapshot_pr
+ogram.d
+At line:1 char:1
++ flutter build apk 
+--split-per-abi > 
+build_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Invalid depfi   
+ le...pshot_program    
+.d:String) [], Rem    
+oteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Invalid depfile: C:\Dev
+Ops\hide_chat\hide_chat
+\.dart_tool\flutter_bui
+ld\ea9aee80dc35726db937
+9373ab1d1f21\kernel_sna
+pshot_program.d
+Error: Couldn't 
+resolve the package 
+'gal' in 
+'package:gal/gal.dart'.
+lib/screens/chat_screen
+.dart:9:8: Error: Not 
+found: 
+'package:gal/gal.dart'
+import 
+'package:gal/gal.dart';
+       ^
+lib/screens/chat_screen
+.dart:169:13: Error: 
+The getter 'Gal' isn't 
+defined for the type 
+'_ChatScreenState'.
+ - '_ChatScreenState' 
+is from 'package:hide_c
+hat/screens/chat_screen
+.dart' ('lib/screens/ch
+at_screen.dart').
+Try correcting the 
+name to the name of an 
+existing getter, or 
+defining a getter or 
+field named 'Gal'.
+      await 
+Gal.putImageBytes(
+            ^^^
+Unhandled exception:
+FileSystemException(uri
+=org-dartlang-untransla
+table-uri:package%3Agal
+%2Fgal.dart; message=St
+andardFileSystem only 
+supports file:* and 
+data:* URIs)
+#0      StandardFileSys
+tem.entityForUri (packa
+ge:front_end/src/api_pr
+ototype/standard_file_s
+ystem.dart:45)
+#1      asFileUri (pack
+age:vm/kernel_front_end
+.dart:1038)
+#2      writeDepfile (p
+ackage:vm/kernel_front_
+end.dart:1201)
+<asynchronous 
+suspension>
+#3      FrontendCompile
+r.compile (package:fron
+tend_server/frontend_se
+rver.dart:751)
+<asynchronous 
+suspension>
+#4      starter (packag
+e:frontend_server/start
+er.dart:102)
+<asynchronous 
+suspension>
+#5      main (file:///C
+:/b/s/w/ir/x/w/sdk/pkg/
+frontend_server/bin/fro
+ntend_server_starter.da
+rt:13)
+<asynchronous 
+suspension>
+
+Target kernel_snapshot_
+program failed: 
+Exception
+
+
+FAILURE: Build failed 
+with an exception.
+
+* What went wrong:
+Execution failed for 
+task ':app:compileFlutt
+erBuildRelease'.
+> Process 'command 'C:\
+DevOps\flutter_windows_
+3.41.1-stable\flutter\b
+in\flutter.bat'' 
+finished with non-zero 
+exit value 1
+
+* Try:
+> Run with 
+--stacktrace option to 
+get the stack trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+get full insights.
+> Get more help at http
+s://help.gradle.org.
+
+BUILD FAILED in 1m 11s
+Running Gradle task 'assembleRelease'...                           72.8s
+Gradle task 
+assembleRelease failed 
+with exit code 1
